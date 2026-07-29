@@ -1,0 +1,124 @@
+/*
+ * GTK Colors - Generated with iNiR theming
+ * This file is overwritten when you change wallpaper
+ */
+
+@define-color accent_color #A9CAE8;
+@define-color accent_fg_color #21435C;
+@define-color accent_bg_color #A9CAE8;
+
+@define-color window_bg_color #0B0F11;
+@define-color window_fg_color #E0E6EE;
+
+@define-color headerbar_bg_color #0B0F11;
+@define-color headerbar_fg_color #E0E6EE;
+
+@define-color popover_bg_color #151A1F;
+@define-color popover_fg_color #A5ACB3;
+
+@define-color view_bg_color #0B0F11;
+@define-color view_fg_color #E0E6EE;
+
+@define-color card_bg_color #101418;
+@define-color card_fg_color #A5ACB3;
+
+@define-color sidebar_bg_color #0B0F11;
+@define-color sidebar_fg_color #E0E6EE;
+@define-color sidebar_border_color #0B0F11;
+@define-color sidebar_backdrop_color #0B0F11;
+
+headerbar {
+    background-color: #0B0F11;
+    box-shadow: none;
+    border-bottom: none;
+}
+
+headerbar separator {
+    background-color: transparent;
+}
+
+.nautilus-window .sidebar,
+.nautilus-window sidebar,
+placessidebar,
+placessidebar list {
+    background-color: #0B0F11;
+    color: #E0E6EE;
+    border-right: none;
+}
+
+placessidebar row {
+    background-color: transparent;
+    color: #E0E6EE;
+}
+
+placessidebar row:hover {
+    background-color: #272F37;
+}
+
+placessidebar row:selected,
+placessidebar row:selected:hover {
+    background-color: #353F48;
+    color: #E0E6EE;
+}
+
+placessidebar image {
+    color: inherit;
+}
+
+.view {
+    background-color: #0B0F11;
+}
+
+separator.sidebar {
+    background-color: transparent;
+    min-width: 0;
+}
+
+/* Context menus and popovers */
+popover,
+popover.background {
+    background-color: #151A1F;
+    color: #A5ACB3;
+}
+
+menu,
+.context-menu,
+.popup {
+    background-color: #151A1F;
+    color: #A5ACB3;
+}
+
+menuitem {
+    color: #A5ACB3;
+}
+
+menuitem:hover,
+menuitem:selected {
+    background-color: #272F37;
+}
+
+menuitem:active,
+menuitem:selected:active {
+    background-color: #353F48;
+    color: #E0E6EE;
+}
+
+button:hover {
+    background-color: #272F37;
+}
+
+button:active {
+    background-color: #353F48;
+    color: #E0E6EE;
+}
+
+entry:focus,
+textview:focus,
+spinbutton:focus {
+    border-color: alpha(#A9CAE8, 0.60);
+    box-shadow: 0 0 0 1px alpha(#A9CAE8, 0.25) inset;
+}
+
+menu separator {
+    background-color: alpha(#A5ACB3, 0.12);
+}

@@ -1,0 +1,13 @@
+darkly-bin
+gowall-bin
+inir-deps
+otf-space-grotesk
+qt6-avif-image-plugin
+ttf-material-symbols-variable-git
+ttf-oxanium
+ttf-readex-pro
+ttf-roboto-flex
+ttf-rubik-vf
+ttf-twemoji
+upscayl-bin
+whitesur-icon-theme

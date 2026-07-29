@@ -1,0 +1,19 @@
+{
+  "version": "2.27.0",
+  "commit": "01434067",
+  "installed_at": "2026-07-28T22:41:13-04:00",
+  "installedAt": "2026-07-28T22:41:13-04:00",
+  "source": "setup-install",
+  "repo_path": "/home/drastyn/iNiR",
+  "repoPath": "/home/drastyn/iNiR",
+  "install_mode": "repo-copy",
+  "installMode": "repo-copy",
+  "update_strategy": "repo-setup",
+  "updateStrategy": "repo-setup",
+  "package_manager": "",
+  "packageManager": "",
+  "package_name": "",
+  "packageName": "",
+  "package_update_hint": "",
+  "packageUpdateHint": ""
+}
